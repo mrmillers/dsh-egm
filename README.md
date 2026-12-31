@@ -1,4 +1,4 @@
-# @mrmillers/dsh-egm
+# @yanzhang65535/dsh-egm
 
 An unofficial community [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 (`dsh`) carrier plugin bundling the Apache-2.0
@@ -31,7 +31,7 @@ fresh `subagent` calls (never `subagent_fork`), caps waves via
 ## Install
 
 ```sh
-dsh plugin --profile web add @mrmillers/dsh-egm
+dsh plugin --profile web add @yanzhang65535/dsh-egm
 ```
 
 Or install directly from GitHub:
@@ -86,7 +86,7 @@ timestamp in `assets/UPSTREAM`.
 
 ## License & credits
 
-- `@mrmillers/dsh-egm` is licensed under the Apache License, Version 2.0 ([LICENSE](LICENSE)).
+- `@yanzhang65535/dsh-egm` is licensed under the Apache License, Version 2.0 ([LICENSE](LICENSE)).
 - Bundled upstream skills, agents, and standards under `assets/` are from
   [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model),
   Copyright 2026 Google LLC, licensed under Apache-2.0. See [NOTICE](NOTICE).
