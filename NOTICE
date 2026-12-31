@@ -1,0 +1,12 @@
+dsh-egm — Elephant-Goldfish Model (EGM) bundle for DeepSeek Harness
+
+This package is an unofficial community plugin bundle for DeepSeek Harness
+(dsh). It is not affiliated with, endorsed by, or maintained by Google LLC.
+
+Third-party assets under `assets/` (`agents/`, `resources/`, `skills/`, and
+`assets/LICENSE`) are unmodified copies from:
+
+  google/elephant-goldfish-model
+  https://github.com/google/elephant-goldfish-model
+  Copyright 2026 Google LLC
+  Licensed under the Apache License, Version 2.0 (see LICENSE and assets/LICENSE).

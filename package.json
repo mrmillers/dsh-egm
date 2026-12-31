@@ -1,0 +1,48 @@
+{
+  "name": "dsh-egm",
+  "version": "0.2.0",
+  "description": "Elephant-Goldfish Model (EGM) slash-command skill bundle for DeepSeek Harness",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "egm",
+    "elephant-goldfish-model",
+    "skills",
+    "review"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrmillers/dsh-egm.git"
+  },
+  "homepage": "https://github.com/mrmillers/dsh-egm#readme",
+  "bugs": {
+    "url": "https://github.com/mrmillers/dsh-egm/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
