@@ -139,6 +139,14 @@ test("bundles all 10 canonical agents, 5 document standards, execution instructi
 	assert.ok(existsSync(join(REPO_ROOT, "NOTICE")));
 });
 
+test("package manifest and cordis patch use scoped @mrmillers/dsh-egm name", () => {
+	const pkg = JSON.parse(readFileSync(join(REPO_ROOT, "package.json"), "utf8"));
+	const patch = readFileSync(join(REPO_ROOT, "cordis.patch.yml"), "utf8");
+	assert.equal(pkg.name, "@mrmillers/dsh-egm");
+	assert.equal(pkg.publishConfig?.access, "public");
+	assert.ok(patch.includes("'@mrmillers/dsh-egm'"));
+});
+
 test("public files contain no hardcoded local home paths", () => {
 	const files = ["lib/index.js", "README.md", "package.json", "NOTICE", "scripts/sync-upstream.sh"];
 	const homePathRe = new RegExp("(?:^|[^A-Za-z0-9_])/(?:Users|home)/[A-Za-z0-9_.-]+");
